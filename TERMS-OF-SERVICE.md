@@ -1,4 +1,4 @@
-                                                                     TERMS OF SERVICE 
+                                                                  
 
 Picture Realm AI is an app  that offers its users a fun way to relax by altering the images into their favorite style.
 
