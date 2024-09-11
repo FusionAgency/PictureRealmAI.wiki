@@ -3,12 +3,15 @@ This privacy policy applies to the Picture Realm AI app (hereby referred to as "
 
 
 Information Collection and Use
-The Application collects information when you download and use it. This information may include information such as
 
-Your device's Internet Protocol address (e.g. IP address)
-The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-The time spent on the Application
-The operating system you use on your mobile device
+When you download and use the Application, we collect the following information:
+
+1. Your device's Internet Protocol address (e.g., IP address)
+2. The pages of the Application that you visit, the time and date of your visit, and the time spent on those pages
+3. The time spent on the Application
+4. The operating system you use on your mobile device
+5. Camera and Gallery Access: Our Application requires access to your device's camera and photo gallery to allow you to take new photos or select existing ones for processing
+6. Storage Permission: We need storage permission to save processed photos to your device's gallery
 
 The Application does not gather precise information about the location of your mobile device.
 
